@@ -1,0 +1,8 @@
+{
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "elapsed_time": 14.494225599999936,
+    "num_requests": 500,
+    "total_num_tokens": 576000,
+    "requests_per_second": 34.49649631505682,
+    "tokens_per_second": 39739.96375494546
+}
