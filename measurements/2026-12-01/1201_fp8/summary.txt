@@ -1,0 +1,18 @@
+
+[M] 설정과 KV 캐시 (util 0.85)
+qwen05      dtype torch.bfloat16, quant None, kv auto, KV 1,019,904토큰
+qwen7b_fp8  dtype torch.bfloat16, quant compressed-tensors, kv auto, KV 72,704토큰
+
+[B] 배치 곡선 스텝 ms (괄호 tok/s)
+     b                 qwen05             qwen7b_fp8
+     1      2.249 (      445)     10.878 (       92)
+     4      2.165 (    1,848)     10.757 (      372)
+    16      2.233 (    7,166)     11.073 (    1,445)
+    64      2.515 (   25,446)     12.313 (    5,198)
+
+[C] 컨텍스트 곡선 (배치 1) 스텝 ms
+     P                 qwen05             qwen7b_fp8
+   128                  2.260                 10.892
+  2048                  2.274                 10.991
+  8192                  2.372                 11.487
+ 16384                  2.547                 12.295
