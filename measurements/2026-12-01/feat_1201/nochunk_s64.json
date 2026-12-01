@@ -1,0 +1,22 @@
+{
+  "tag": "nochunk_s64",
+  "mode": "nochunk",
+  "slots": 64,
+  "vllm": "0.34.0",
+  "torch": "2.14.0+cu132",
+  "start_s": 10.238962025999854,
+  "chunked_prefill": false,
+  "max_num_batched_tokens": 8192,
+  "cudagraph_mode": "FULL_AND_PIECEWISE",
+  "prefix_caching": false,
+  "eager": false,
+  "throughput": {
+    "sec": [
+      0.6546488040000895,
+      0.7293183780000163,
+      0.6643201290000889
+    ],
+    "tok_s_mean": 26575.072668577108,
+    "tok_s_std": 1531.6568949335815
+  }
+}

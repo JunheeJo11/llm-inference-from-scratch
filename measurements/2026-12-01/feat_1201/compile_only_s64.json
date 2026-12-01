@@ -1,0 +1,22 @@
+{
+  "tag": "compile_only_s64",
+  "mode": "compile_only",
+  "slots": 64,
+  "vllm": "0.34.0",
+  "torch": "2.14.0+cu132",
+  "start_s": 18.785724051000102,
+  "chunked_prefill": true,
+  "max_num_batched_tokens": 8192,
+  "cudagraph_mode": "NONE",
+  "prefix_caching": false,
+  "eager": false,
+  "throughput": {
+    "sec": [
+      0.8563133010000001,
+      0.868391795999969,
+      0.8624458619999587
+    ],
+    "tok_s_mean": 20992.503677356653,
+    "tok_s_std": 147.03524925137071
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "tag": "base_s4",
+  "mode": "base",
+  "slots": 4,
+  "vllm": "0.34.0",
+  "torch": "2.14.0+cu132",
+  "start_s": 13.095341562000044,
+  "chunked_prefill": true,
+  "max_num_batched_tokens": 1024,
+  "cudagraph_mode": "FULL_AND_PIECEWISE",
+  "prefix_caching": false,
+  "eager": false,
+  "throughput": {
+    "sec": [
+      4.830604127000015,
+      4.842100409000068,
+      4.760502266000003
+    ],
+    "tok_s_mean": 3762.993727119535,
+    "tok_s_std": 34.71617536476084
+  },
+  "batch1": {
+    "ttft_ms": 3.2736299999669427,
+    "tpot_ms": 0.870208472441287
+  }
+}

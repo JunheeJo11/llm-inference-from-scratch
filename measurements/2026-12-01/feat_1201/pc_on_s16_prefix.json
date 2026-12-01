@@ -1,0 +1,27 @@
+{
+  "tag": "pc_on_s16_prefix",
+  "mode": "pc_on",
+  "slots": 16,
+  "vllm": "0.34.0",
+  "torch": "2.14.0+cu132",
+  "start_s": 10.18204283199998,
+  "chunked_prefill": true,
+  "max_num_batched_tokens": 4096,
+  "cudagraph_mode": "FULL_AND_PIECEWISE",
+  "prefix_caching": true,
+  "eager": false,
+  "prefix": {
+    "sec": [
+      0.668354016999956,
+      0.6496860929999002,
+      0.6505061860000296
+    ],
+    "tok_s_mean": 12486.471179130547,
+    "tok_s_std": 198.90641436654658,
+    "hit_rate": [
+      0.9194711538461539,
+      0.9194711538461539,
+      0.9194711538461539
+    ]
+  }
+}

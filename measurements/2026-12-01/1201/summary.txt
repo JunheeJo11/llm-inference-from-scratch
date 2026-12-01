@@ -1,0 +1,17 @@
+
+[T] 처리량 tok/s (bf16, prefix caching 끔, 요청 256개)
+mode                    슬롯 4          슬롯 64   base 대비 s4     s64
+base                   3,763         26,804        1.00x   1.00x
+eager                  2,035         19,559        0.54x   0.73x
+compile_only           2,190         20,993        0.58x   0.78x
+nochunk                3,903         26,575        1.04x   0.99x
+
+[L] 배치 1 (P 32, n 128, 중앙값)
+base          TTFT   3.27 ms   TPOT 0.870 ms
+eager         TTFT   3.44 ms   TPOT 1.777 ms
+compile_only  TTFT   3.24 ms   TPOT 1.700 ms
+nochunk       TTFT   3.21 ms   TPOT 0.851 ms
+
+[P] 공통 앞부분 192토큰 (슬롯 16)
+base              11,858 ± 461 tok/s   적중 0.0%
+pc_on             12,486 ± 199 tok/s   적중 91.9%
