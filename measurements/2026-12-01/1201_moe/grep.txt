@@ -1,0 +1,10 @@
+logs/1201_moe/dense2b.txt:(EngineCore pid=13157) INFO 12-01 16:23:45 [model_runner.py:441] Model loading took 4.74 GiB memory and 54.595995 seconds
+logs/1201_moe/dense2b.txt:(EngineCore pid=13157) INFO 12-01 16:24:16 [kv_cache_utils.py:1168] GPU KV cache size: 91,136 tokens, Maximum concurrency for 512 tokens per request: 178.00x
+logs/1201_moe/dense2b.txt:(MainProcess pid=12967) WARNING 12-01 16:24:17 [base.py:383] Traceback (most recent call last):
+logs/1201_moe/moe.txt:(EngineCore pid=12162) INFO 12-01 16:21:40 [model_runner.py:441] Model loading took 2.5 GiB memory and 29.179841 seconds
+logs/1201_moe/moe.txt:(EngineCore pid=12162) WARNING 12-01 16:21:47 [fused_moe.py:1253] Using default MoE config. Performance might be sub-optimal! Config file not found at /home/junhee/llm-study/vllm-lab/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=32,N=512,device_name=NVIDIA_GeForce_RTX_5070_Ti.json
+logs/1201_moe/moe.txt:(EngineCore pid=12162) INFO 12-01 16:22:10 [kv_cache_utils.py:1168] GPU KV cache size: 205,824 tokens, Maximum concurrency for 512 tokens per request: 402.00x
+logs/1201_moe/moe.txt:(MainProcess pid=11992) WARNING 12-01 16:22:11 [base.py:383] Traceback (most recent call last):
+logs/1201_moe/qwen05.txt:(EngineCore pid=11499) INFO 12-01 16:20:17 [model_runner.py:441] Model loading took 0.93 GiB memory and 3.038770 seconds
+logs/1201_moe/qwen05.txt:(EngineCore pid=11499) INFO 12-01 16:20:37 [kv_cache_utils.py:1168] GPU KV cache size: 954,368 tokens, Maximum concurrency for 512 tokens per request: 1864.00x
+logs/1201_moe/qwen05.txt:(MainProcess pid=11327) WARNING 12-01 16:20:38 [base.py:383] Traceback (most recent call last):
