@@ -1,0 +1,16 @@
+환경: {'torch': '2.14.0+cu132', 'cuda': '13.2', 'gpu': 'NVIDIA GeForce RTX 5070 Ti', 'capability': 'sm_120'}
+
+[대역폭] 사양 896 GB/s
+  0.25 GiB  copy    758 GB/s (0.708 ms)   read    745 GB/s (0.360 ms)
+  1.00 GiB  copy    764 GB/s (2.810 ms)   read    837 GB/s (1.282 ms)
+  2.00 GiB  copy    764 GB/s (5.621 ms)   read    843 GB/s (2.549 ms)
+
+[행렬곱] 사양 bf16 약 88 TFLOPS (배경정보 기준)
+  bfloat16 N= 2048    79.0 TFLOPS (0.218 ms, std 0.082)
+  bfloat16 N= 4096    96.6 TFLOPS (1.422 ms, std 0.157)
+  bfloat16 N= 8192    95.9 TFLOPS (11.461 ms, std 0.314)
+  float32  N= 2048    29.6 TFLOPS (0.580 ms, std 0.010)
+  float32  N= 4096    33.8 TFLOPS (4.066 ms, std 0.102)
+  float32  N= 8192    32.5 TFLOPS (33.809 ms, std 0.302)
+
+저장: measurements/2026-12-02/gpu_peak.json

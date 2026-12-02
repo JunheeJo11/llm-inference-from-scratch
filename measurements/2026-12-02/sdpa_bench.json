@@ -1,0 +1,300 @@
+{
+  "env": {
+    "torch": "2.14.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "capability": "sm_120"
+  },
+  "args": {
+    "batch": 1,
+    "heads": 8,
+    "head_dim": 64,
+    "dtype": "bfloat16",
+    "lens": "128,256,512,1024,2048,4096,8192",
+    "warmup": 5,
+    "iters": 20,
+    "out": "measurements/2026-12-02/sdpa_bench.json"
+  },
+  "results": [
+    {
+      "N": 128,
+      "backend": "math",
+      "score_matrix_mb": 0.25,
+      "status": "ok",
+      "extra_mb": 2.18896484375,
+      "ms": 0.19603200256824493,
+      "std": 0.24119729365892897,
+      "max_err": 0.0
+    },
+    {
+      "N": 128,
+      "backend": "flash",
+      "score_matrix_mb": 0.25,
+      "status": "ok",
+      "extra_mb": 0.1298828125,
+      "ms": 0.021967999637126923,
+      "std": 0.014861400537356283,
+      "max_err": 0.0078125
+    },
+    {
+      "N": 128,
+      "backend": "efficient",
+      "score_matrix_mb": 0.25,
+      "status": "ok",
+      "extra_mb": 0.1259765625,
+      "ms": 0.03767999820411205,
+      "std": 0.02815019911913954,
+      "max_err": 0.0078125
+    },
+    {
+      "N": 128,
+      "backend": "naive",
+      "score_matrix_mb": 0.25,
+      "status": "ok",
+      "extra_mb": 0.640625,
+      "ms": 0.09163200110197067,
+      "std": 0.12536752166034143,
+      "max_err": 0.015625
+    },
+    {
+      "N": 256,
+      "backend": "math",
+      "score_matrix_mb": 1.0,
+      "status": "ok",
+      "extra_mb": 6.75244140625,
+      "ms": 0.17590400576591492,
+      "std": 0.10279464343444618,
+      "max_err": 0.0
+    },
+    {
+      "N": 256,
+      "backend": "flash",
+      "score_matrix_mb": 1.0,
+      "status": "ok",
+      "extra_mb": 0.2587890625,
+      "ms": 0.025071999989449978,
+      "std": 0.019376113790548974,
+      "max_err": 0.0078125
+    },
+    {
+      "N": 256,
+      "backend": "efficient",
+      "score_matrix_mb": 1.0,
+      "status": "ok",
+      "extra_mb": 0.2509765625,
+      "ms": 0.039424000307917595,
+      "std": 0.016665843623438367,
+      "max_err": 0.0078125
+    },
+    {
+      "N": 256,
+      "backend": "naive",
+      "score_matrix_mb": 1.0,
+      "status": "ok",
+      "extra_mb": 2.3125,
+      "ms": 0.09996800124645233,
+      "std": 0.052647403697060335,
+      "max_err": 0.015625
+    },
+    {
+      "N": 512,
+      "backend": "math",
+      "score_matrix_mb": 4.0,
+      "status": "ok",
+      "extra_mb": 23.00439453125,
+      "ms": 0.2994239926338196,
+      "std": 0.12690375329583978,
+      "max_err": 0.0
+    },
+    {
+      "N": 512,
+      "backend": "flash",
+      "score_matrix_mb": 4.0,
+      "status": "ok",
+      "extra_mb": 2.5478515625,
+      "ms": 0.041519999504089355,
+      "std": 0.09195414723480533,
+      "max_err": 0.015625
+    },
+    {
+      "N": 512,
+      "backend": "efficient",
+      "score_matrix_mb": 4.0,
+      "status": "ok",
+      "extra_mb": 0.5009765625,
+      "ms": 0.2284800037741661,
+      "std": 0.10850689169762702,
+      "max_err": 0.015625
+    },
+    {
+      "N": 512,
+      "backend": "naive",
+      "score_matrix_mb": 4.0,
+      "status": "ok",
+      "extra_mb": 8.75,
+      "ms": 0.13836800307035446,
+      "std": 0.044285067669422404,
+      "max_err": 0.015625
+    },
+    {
+      "N": 1024,
+      "backend": "math",
+      "score_matrix_mb": 16.0,
+      "status": "ok",
+      "extra_mb": 84.00830078125,
+      "ms": 0.5762879848480225,
+      "std": 0.2508667423992445,
+      "max_err": 0.0
+    },
+    {
+      "N": 1024,
+      "backend": "flash",
+      "score_matrix_mb": 16.0,
+      "status": "ok",
+      "extra_mb": 1.0322265625,
+      "ms": 0.045552000403404236,
+      "std": 0.08099222347589571,
+      "max_err": 0.015625
+    },
+    {
+      "N": 1024,
+      "backend": "efficient",
+      "score_matrix_mb": 16.0,
+      "status": "ok",
+      "extra_mb": 1.0009765625,
+      "ms": 0.1162399984896183,
+      "std": 0.07223116200070685,
+      "max_err": 0.015625
+    },
+    {
+      "N": 1024,
+      "backend": "naive",
+      "score_matrix_mb": 16.0,
+      "status": "ok",
+      "extra_mb": 34.0,
+      "ms": 0.1783680021762848,
+      "std": 0.029493147900525086,
+      "max_err": 0.015625
+    },
+    {
+      "N": 2048,
+      "backend": "math",
+      "score_matrix_mb": 64.0,
+      "status": "ok",
+      "extra_mb": 320.01611328125,
+      "ms": 2.336176037788391,
+      "std": 0.07999975038090179,
+      "max_err": 0.0
+    },
+    {
+      "N": 2048,
+      "backend": "flash",
+      "score_matrix_mb": 64.0,
+      "status": "ok",
+      "extra_mb": 2.0634765625,
+      "ms": 0.12961599975824356,
+      "std": 0.041367454075626066,
+      "max_err": 0.015625
+    },
+    {
+      "N": 2048,
+      "backend": "efficient",
+      "score_matrix_mb": 64.0,
+      "status": "ok",
+      "extra_mb": 2.0009765625,
+      "ms": 0.2431039959192276,
+      "std": 0.014975914704220048,
+      "max_err": 0.015625
+    },
+    {
+      "N": 2048,
+      "backend": "naive",
+      "score_matrix_mb": 64.0,
+      "status": "ok",
+      "extra_mb": 134.0,
+      "ms": 1.0811840295791626,
+      "std": 0.052612881245527994,
+      "max_err": 0.015625
+    },
+    {
+      "N": 4096,
+      "backend": "math",
+      "score_matrix_mb": 256.0,
+      "status": "ok",
+      "extra_mb": 1248.03173828125,
+      "ms": 9.43559980392456,
+      "std": 0.39330655237346035,
+      "max_err": 0.0
+    },
+    {
+      "N": 4096,
+      "backend": "flash",
+      "score_matrix_mb": 256.0,
+      "status": "ok",
+      "extra_mb": 4.1259765625,
+      "ms": 0.3291520029306412,
+      "std": 0.025587173653562594,
+      "max_err": 0.0078125
+    },
+    {
+      "N": 4096,
+      "backend": "efficient",
+      "score_matrix_mb": 256.0,
+      "status": "ok",
+      "extra_mb": 4.0009765625,
+      "ms": 0.5937920212745667,
+      "std": 0.02971380122172258,
+      "max_err": 0.0078125
+    },
+    {
+      "N": 4096,
+      "backend": "naive",
+      "score_matrix_mb": 256.0,
+      "status": "ok",
+      "extra_mb": 532.0,
+      "ms": 4.419343948364258,
+      "std": 0.17313307078680823,
+      "max_err": 0.0078125
+    },
+    {
+      "N": 8192,
+      "backend": "math",
+      "score_matrix_mb": 1024.0,
+      "status": "ok",
+      "extra_mb": 4928.06298828125,
+      "ms": 36.99012756347656,
+      "std": 0.48757224874664223,
+      "max_err": 0.0
+    },
+    {
+      "N": 8192,
+      "backend": "flash",
+      "score_matrix_mb": 1024.0,
+      "status": "ok",
+      "extra_mb": 8.2509765625,
+      "ms": 0.9537439942359924,
+      "std": 0.06401897094483683,
+      "max_err": 0.015625
+    },
+    {
+      "N": 8192,
+      "backend": "efficient",
+      "score_matrix_mb": 1024.0,
+      "status": "ok",
+      "extra_mb": 8.0009765625,
+      "ms": 1.93231999874115,
+      "std": 0.13233126045899427,
+      "max_err": 0.015625
+    },
+    {
+      "N": 8192,
+      "backend": "naive",
+      "score_matrix_mb": 1024.0,
+      "status": "ok",
+      "extra_mb": 2120.0,
+      "ms": 17.46735954284668,
+      "std": 0.342180373945407,
+      "max_err": 0.015625
+    }
+  ]
+}
