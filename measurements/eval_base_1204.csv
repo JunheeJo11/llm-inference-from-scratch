@@ -1,0 +1,17 @@
+run,model,dtype,shot,chat,task,n,acc,acc_se,acc_norm,acc_norm_se,time_s
+eval/base_1204,Qwen2.5-0.5B-Instruct,bfloat16,0,끔,arc_challenge,1000,30.3,1.5,32.5,1.5,578.1435217420003
+eval/base_1204,Qwen2.5-1.5B-Instruct,bfloat16,0,끔,arc_challenge,1000,43.3,1.6,46.0,1.6,260.88099604000035
+eval/base_1204,Qwen2.5-0.5B-Instruct,bfloat16,0,끔,arc_easy,1000,64.3,1.5,59.8,1.6,578.1435217420003
+eval/base_1204,Qwen2.5-1.5B-Instruct,bfloat16,0,끔,arc_easy,1000,75.5,1.4,76.0,1.4,260.88099604000035
+eval/base_1204,Qwen2.5-0.5B-Instruct,bfloat16,0,끔,hellaswag,1000,40.4,1.6,50.4,1.6,578.1435217420003
+eval/base_1204,Qwen2.5-1.5B-Instruct,bfloat16,0,끔,hellaswag,1000,46.3,1.6,59.7,1.6,260.88099604000035
+eval/base_1204,Qwen2.5-0.5B-Instruct,bfloat16,,끔,mmlu,,46.3,0.4,,,578.1435217420003
+eval/base_1204,Qwen2.5-1.5B-Instruct,bfloat16,,끔,mmlu,,60.6,0.4,,,260.88099604000035
+eval/base_1204,Qwen2.5-0.5B-Instruct,bfloat16,0,끔,mmlu_humanities,,42.8,0.7,,,578.1435217420003
+eval/base_1204,Qwen2.5-1.5B-Instruct,bfloat16,0,끔,mmlu_humanities,,55.0,0.7,,,260.88099604000035
+eval/base_1204,Qwen2.5-0.5B-Instruct,bfloat16,0,끔,mmlu_other,,50.9,0.9,,,578.1435217420003
+eval/base_1204,Qwen2.5-1.5B-Instruct,bfloat16,0,끔,mmlu_other,,64.8,0.8,,,260.88099604000035
+eval/base_1204,Qwen2.5-0.5B-Instruct,bfloat16,0,끔,mmlu_social_sciences,,53.3,0.9,,,578.1435217420003
+eval/base_1204,Qwen2.5-1.5B-Instruct,bfloat16,0,끔,mmlu_social_sciences,,70.9,0.8,,,260.88099604000035
+eval/base_1204,Qwen2.5-0.5B-Instruct,bfloat16,0,끔,mmlu_stem,,39.4,0.9,,,578.1435217420003
+eval/base_1204,Qwen2.5-1.5B-Instruct,bfloat16,0,끔,mmlu_stem,,53.8,0.9,,,260.88099604000035
